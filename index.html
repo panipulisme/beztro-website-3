@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Beztro Electronics - Distributor Resmi Small Home Appliances Terpercaya di Indonesia. Belanja seru, diskon menarik, garansi resmi!">
+<title>Beztro Electronics - Belanja Peralatan Rumah Jadi Lebih Seru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <span class="pulse-dot"></span>
+      Gratis ongkir untuk pembelian di atas Rp 300.000 + Cashback poin loyalty!
+    </div>
+    <div class="topbar-right">
+      <a onclick="navigate('track')">Lacak Pesanan</a>
+      <a>Hubungi Kami</a>
+      <a onclick="navigate('b2b')">B2B / Reseller</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-inner">
+    <a class="logo" onclick="navigate('home')">
+      <div class="logo-box">BZ</div>
+      <div class="logo-text"><strong>beztro</strong><span>Electronics</span></div>
+    </a>
+    <div class="nav-links">
+      <a onclick="navigate('home')" id="nav-home" class="active">Beranda</a>
+      <a onclick="navigate('products')" id="nav-products">Produk</a>
+      <a onclick="navigate('blog')" id="nav-blog">Blog</a>
+      <a onclick="navigate('about')" id="nav-about">Tentang Kami</a>
+    </div>
+    <div class="nav-right">
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Cari produk...">
+      </div>
+      <a class="nav-icon" onclick="navigate('compare')" title="Bandingkan">
+        ⚖️
+        <span class="badge badge-purple">2</span>
+      </a>
+      <a class="nav-icon" onclick="navigate('wishlist')" title="Wishlist">
+        ♥
+        <span class="badge badge-pink">5</span>
+      </a>
+      <a class="nav-icon" onclick="navigate('cart')" title="Keranjang">
+        🛒
+        <span class="badge">3</span>
+      </a>
+      <a class="loyalty-pill" onclick="navigate('account')">
+        <span class="loyalty-icon">🏆</span>
+        <div class="loyalty-text"><strong>Gold</strong><span>2.450 poin</span></div>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: HOME -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">✨ Distributor Resmi Small Home Appliances</div>
+        <h1>Bikin Rumah Lebih <span class="text-gradient">Nyaman</span>, Belanja Jadi Lebih <span class="text-gradient-2">Seru</span></h1>
+        <p>Koleksi lengkap small home appliances berkualitas tinggi. Kumpulkan poin di setiap belanja, dapatkan badge eksklusif, dan tukar hadiah menarik!</p>
+        <div class="hero-actions">
+          <a class="btn-primary" onclick="navigate('products')">Belanja Sekarang</a>
+          <a class="btn-outline" onclick="navigate('b2b')">Lihat Katalog B2B</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><strong>10.000+</strong><span>Produk Terjual</span></div>
+          <div class="stat-item"><strong>500+</strong><span>Mitra Reseller</span></div>
+          <div class="stat-item"><strong>4.8 ★</strong><span>Rating Pelanggan</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-img hero-card-img-1">
+          🌬️
+          <span class="hero-card-badge">🔥 Best Seller</span>
+        </div>
+        <div class="hero-card-label">Produk Unggulan</div>
+        <h3>Air Purifier Beztro Pro X1</h3>
+        <p>Teknologi HEPA Filter Terbaru</p>
+        <div class="price-row">
+          <div>
+            <div class="price-old">Rp 850.000</div>
+            <div class="price-new">Rp 699.000</div>
+          </div>
+          <button class="btn-primary btn-sm" onclick="navigate('detail')">Beli</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATEGORI -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-eyebrow">Kategori Produk</div>
+      <h2 class="section-title">Temukan Produk Sesuai Kebutuhan</h2>
+      <p class="section-sub">Dari dapur hingga kamar tidur, kami menyediakan solusi lengkap untuk rumah Anda</p>
+    </div>
+    <div class="cat-grid">
+      <a class="cat-card cat-1" onclick="navigate('products')"><div class="cat-icon">🌬️</div><h3>Air Purifier</h3><span>24 Produk</span></a>
+      <a class="cat-card cat-2" onclick="navigate('products')"><div class="cat-icon">☕</div><h3>Coffee Maker</h3><span>18 Produk</span></a>
+      <a class="cat-card cat-3" onclick="navigate('products')"><div class="cat-icon">🍳</div><h3>Peralatan Masak</h3><span>32 Produk</span></a>
+      <a class="cat-card cat-4" onclick="navigate('products')"><div class="cat-icon">❄️</div><h3>Pendingin Ruangan</h3><span>15 Produk</span></a>
+      <a class="cat-card cat-5" onclick="navigate('products')"><div class="cat-icon">🫧</div><h3>Vacuum Cleaner</h3><span>12 Produk</span></a>
+      <a class="cat-card cat-6" onclick="navigate('products')"><div class="cat-icon">👔</div><h3>Setrika & Laundry</h3><span>20 Produk</span></a>
+      <a class="cat-card cat-7" onclick="navigate('products')"><div class="cat-icon">💡</div><h3>Smart Home</h3><span>9 Produk</span></a>
+      <a class="cat-card cat-8" onclick="navigate('products')"><div class="cat-icon">🪒</div><h3>Perawatan Diri</h3><span>28 Produk</span></a>
+    </div>
+  </div>
+
+  <!-- SPIN WHEEL PROMO -->
+  <div class="section">
+    <div class="spin-section">
+      <div class="spin-text">
+        <div class="section-eyebrow" style="color:#fff">Hadiah Spesial</div>
+        <h2>Putar & Menangkan Voucher Diskon Hari Ini!</h2>
+        <p>Setiap pengguna baru berkesempatan memutar roda keberuntungan satu kali per hari. Menangkan voucher hingga 50%!</p>
+        <button class="btn-white" onclick="openSpinWheel()">🎰 Putar Sekarang</button>
+      </div>
+      <div class="spin-wheel-preview">
+        <div class="wheel" id="homeWheel">
+          <div class="wheel-segment seg-1">5%</div>
+          <div class="wheel-segment seg-2">10%</div>
+          <div class="wheel-segment seg-3">15%</div>
+          <div class="wheel-segment seg-4">20%</div>
+          <div class="wheel-segment seg-5">25%</div>
+          <div class="wheel-segment seg-6">50%</div>
+          <div class="wheel-segment seg-7">7%</div>
+          <div class="wheel-segment seg-8">Coba Lagi</div>
+        </div>
+        <div class="wheel-pointer">▼</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUK TERBARU -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-eyebrow">Koleksi Terbaru</div>
+      <h2 class="section-title">Produk Pilihan Minggu Ini</h2>
+    </div>
+    <div class="prod-grid">
+      <div class="prod-card" onclick="navigate('detail')">
+        <div class="prod-img prod-img-1">🌬️
+          <span class="prod-badge-sale">-18%</span>
+          <button class="wish-btn" onclick="toggleWish(event,this)">♡</button>
+        </div>
+        <div class="prod-body">
+          <div class="prod-category cat-tag-1">Air Purifier</div>
+          <div class="prod-name">Beztro Pro X1 Air Purifier HEPA</div>
+          <div class="prod-rating"><span class="stars">★★★★★</span> 4.9 (214)</div>
+          <div class="prod-footer">
+            <div><div class="prod-price-old">Rp 850.000</div><div class="prod-price">Rp 699.000</div></div>
+            <button class="btn-cart" onclick="event.stopPropagation()">🛒</button>
+          </div>
+          <label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label>
+        </div>
+      </div>
+      <div class="prod-card" onclick="navigate('detail')">
+        <div class="prod-img prod-img-2">☕
+          <span class="prod-badge-new">Baru</span>
+          <button class="wish-btn" onclick="toggleWish(event,this)">♡</button>
+        </div>
+        <div class="prod-body">
+          <div class="prod-category cat-tag-2">Coffee Maker</div>
+          <div class="prod-name">Espresso Pro 3000 Automatic</div>
+          <div class="prod-rating"><span class="stars">★★★★★</span> 4.8 (98)</div>
+          <div class="prod-footer">
+            <div><div class="prod-price-old">Rp 1.200.000</div><div class="prod-price">Rp 999.000</div></div>
+            <button class="btn-cart" onclick="event.stopPropagation()">🛒</button>
+          </div>
+          <label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox" checked> Bandingkan</label>
+        </div>
+      </div>
+      <div class="prod-card" onclick="navigate('detail')">
+        <div class="prod-img prod-img-3">🫧
+          <button class="wish-btn active" onclick="toggleWish(event,this)">♥</button>
+        </div>
+        <div class="prod-body">
+          <div class="prod-category cat-tag-3">Vacuum Cleaner</div>
+          <div class="prod-name">SmartVac Cyclone 2200W Cordless</div>
+          <div class="prod-rating"><span class="stars">★★★★☆</span> 4.6 (156)</div>
+          <div class="prod-footer">
+            <div><div class="prod-price-old">Rp 780.000</div><div class="prod-price">Rp 649.000</div></div>
+            <button class="btn-cart" onclick="event.stopPropagation()">🛒</button>
+          </div>
+          <label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox" checked> Bandingkan</label>
+        </div>
+      </div>
+      <div class="prod-card" onclick="navigate('detail')">
+        <div class="prod-img prod-img-4">🍳
+          <span class="prod-badge-sale">-25%</span>
+          <button class="wish-btn" onclick="toggleWish(event,this)">♡</button>
+        </div>
+        <div class="prod-body">
+          <div class="prod-category cat-tag-4">Peralatan Masak</div>
+          <div class="prod-name">Air Fryer Digital 5L Touchscreen</div>
+          <div class="prod-rating"><span class="stars">★★★★★</span> 4.9 (312)</div>
+          <div class="prod-footer">
+            <div><div class="prod-price-old">Rp 620.000</div><div class="prod-price">Rp 465.000</div></div>
+            <button class="btn-cart" onclick="event.stopPropagation()">🛒</button>
+          </div>
+          <label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px">
+      <a class="btn-outline" onclick="navigate('products')">Lihat Semua Produk →</a>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="trust-banner">
+    <div class="trust-inner">
+      <div class="trust-item"><div class="trust-icon trust-icon-1">🛡️</div><h4>Garansi Resmi</h4><p>Bergaransi resmi 1-2 tahun</p></div>
+      <div class="trust-item"><div class="trust-icon trust-icon-2">🚚</div><h4>Pengiriman Cepat</h4><p>1-3 hari ke seluruh Indonesia</p></div>
+      <div class="trust-item"><div class="trust-icon trust-icon-3">🔄</div><h4>Bebas Retur</h4><p>Retur mudah dalam 7 hari</p></div>
+      <div class="trust-item"><div class="trust-icon trust-icon-4">💬</div><h4>CS 24/7</h4><p>Live chat siap membantu</p></div>
+    </div>
+  </div>
+
+  <!-- LOYALTY BANNER -->
+  <div class="section">
+    <div class="loyalty-section">
+      <div class="loyalty-content">
+        <div class="section-eyebrow" style="color:#6C5CE7">Beztro Rewards</div>
+        <h2 class="section-title">Belanja Makin Untung dengan Poin Loyalty</h2>
+        <p class="section-sub" style="margin:0 0 24px">Kumpulkan poin di setiap transaksi, naik level, dan tukarkan dengan voucher eksklusif</p>
+        <div class="tier-grid">
+          <div class="tier-card tier-bronze">
+            <div class="tier-icon">🥉</div>
+            <h4>Bronze</h4>
+            <span>0 - 999 poin</span>
+            <p>Cashback 2% setiap belanja</p>
+          </div>
+          <div class="tier-card tier-silver">
+            <div class="tier-icon">🥈</div>
+            <h4>Silver</h4>
+            <span>1.000 - 2.499 poin</span>
+            <p>Cashback 3% + Gratis ongkir</p>
+          </div>
+          <div class="tier-card tier-gold active-tier">
+            <div class="tier-icon">🥇</div>
+            <h4>Gold</h4>
+            <span>2.500 - 4.999 poin</span>
+            <p>Cashback 5% + Akses early sale</p>
+            <span class="current-badge">Level Kamu</span>
+          </div>
+          <div class="tier-card tier-platinum">
+            <div class="tier-icon">💎</div>
+            <h4>Platinum</h4>
+            <span>5.000+ poin</span>
+            <p>Cashback 8% + Hadiah ulang tahun</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-eyebrow">Testimoni</div>
+      <h2 class="section-title">Yang Pelanggan Katakan</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card testi-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Air purifier dari Beztro benar-benar mengubah kualitas udara di rumah saya. Anak saya yang alergi sudah jauh berkurang gejalanya. Pengiriman juga super cepat!"</p>
+        <div class="testi-author"><div class="testi-avatar testi-avatar-1">SR</div><div><div class="testi-name">Sari Rahayu</div><div class="testi-loc">Jakarta Selatan ✓ Terverifikasi</div></div></div>
+      </div>
+      <div class="testi-card testi-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Sebagai reseller, Beztro sangat membantu bisnis saya. Margin kompetitif, stok selalu tersedia, dan tim B2B-nya responsif. Sudah 2 tahun partnership!"</p>
+        <div class="testi-author"><div class="testi-avatar testi-avatar-2">BW</div><div><div class="testi-name">Budi Wijaya</div><div class="testi-loc">Surabaya · Mitra Reseller</div></div></div>
+      </div>
+      <div class="testi-card testi-3">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Suka banget sama fitur poinnya! Tiap belanja jadi makin semangat karena bisa naik level dan dapet cashback lebih besar. Spin wheel-nya juga seru!"</p>
+        <div class="testi-author"><div class="testi-avatar testi-avatar-3">DL</div><div><div class="testi-name">Dewi Lestari</div><div class="testi-loc">Bandung ✓ Terverifikasi</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B2B -->
+  <div class="section">
+    <div class="b2b-section">
+      <div>
+        <div class="section-eyebrow" style="color:#FF6B4A">Program B2B</div>
+        <h2 class="b2b-title">Partner Bisnis Terpercaya untuk <span class="text-gradient">Reseller</span> & Korporat</h2>
+        <p class="b2b-desc">Bergabunglah dengan 500+ mitra reseller kami dan nikmati keuntungan eksklusif: harga khusus, dukungan teknis, dan program loyalty yang menguntungkan.</p>
+        <div class="b2b-features">
+          <div class="b2b-feat"><div class="b2b-feat-icon b2b-icon-1">💰</div><div class="b2b-feat-text"><strong>Harga Grosir Kompetitif</strong><span>Margin hingga 30% lebih tinggi</span></div></div>
+          <div class="b2b-feat"><div class="b2b-feat-icon b2b-icon-2">📦</div><div class="b2b-feat-text"><strong>Minimum Order Fleksibel</strong><span>MOQ mulai dari 5 unit per produk</span></div></div>
+          <div class="b2b-feat"><div class="b2b-feat-icon b2b-icon-3">🤝</div><div class="b2b-feat-text"><strong>Dukungan Dedicated</strong><span>Account manager khusus untuk mitra</span></div></div>
+        </div>
+        <div style="margin-top:28px;display:flex;gap:12px">
+          <a class="btn-primary" onclick="navigate('b2b')">Daftar Reseller</a>
+          <a class="btn-outline" onclick="navigate('b2b')">Unduh Katalog</a>
+        </div>
+      </div>
+      <div class="b2b-stats">
+        <div class="b2b-stat b2b-stat-1"><strong>500+</strong><span>Mitra Reseller Aktif</span></div>
+        <div class="b2b-stat b2b-stat-2"><strong>30%</strong><span>Margin Kompetitif</span></div>
+        <div class="b2b-stat b2b-stat-3"><strong>48 Jam</strong><span>Pengiriman B2B</span></div>
+        <div class="b2b-stat b2b-stat-4"><strong>100%</strong><span>Kepuasan Mitra</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APP CTA -->
+  <div class="app-cta">
+    <div class="app-cta-inner">
+      <div>
+        <div class="section-eyebrow" style="color:#fff">Aplikasi Mobile</div>
+        <h2>Belanja Lebih Mudah dengan Aplikasi Beztro</h2>
+        <p>Download sekarang dan nikmati pengalaman berbelanja yang lebih nyaman. Tersedia di Google Play Store!</p>
+        <a href="#" class="play-btn">
+          <span style="font-size:28px">▶</span>
+          <div style="text-align:left"><div style="font-size:11px;opacity:0.8">Dapatkan di</div><div style="font-size:16px;font-weight:700">Google Play</div></div>
+        </a>
+      </div>
+      <div class="app-emoji">📱</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: PRODUCTS -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-products" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Semua Produk</span></div></div>
+  <div class="page-hero"><div class="page-hero-inner"><h1>Semua Produk</h1><p>Temukan koleksi lengkap small home appliances berkualitas tinggi</p></div></div>
+  <div class="products-layout">
+    <aside class="sidebar">
+      <div class="filter-card">
+        <div class="filter-title">Kategori <span class="filter-clear">Reset</span></div>
+        <div class="filter-option"><input type="checkbox" id="cat1" checked><label for="cat1">Air Purifier <span>(24)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat2"><label for="cat2">Coffee Maker <span>(18)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat3"><label for="cat3">Peralatan Masak <span>(32)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat4"><label for="cat4">Vacuum Cleaner <span>(12)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat5"><label for="cat5">Pendingin Ruangan <span>(15)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat6"><label for="cat6">Setrika & Laundry <span>(20)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat7"><label for="cat7">Smart Home <span>(9)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="cat8"><label for="cat8">Perawatan Diri <span>(28)</span></label></div>
+      </div>
+      <div class="filter-card">
+        <div class="filter-title">Harga</div>
+        <div class="price-range">
+          <input type="text" placeholder="Min" value="0">
+          <input type="text" placeholder="Max" value="2.000.000">
+        </div>
+        <div style="margin-top:12px"><button class="btn-primary" style="width:100%;padding:10px;font-size:13px">Terapkan</button></div>
+      </div>
+      <div class="filter-card">
+        <div class="filter-title">Rating</div>
+        <div class="filter-option"><input type="checkbox" id="r5"><label for="r5">★★★★★ (5.0)</label></div>
+        <div class="filter-option"><input type="checkbox" id="r4" checked><label for="r4">★★★★☆ (4.0+)</label></div>
+        <div class="filter-option"><input type="checkbox" id="r3"><label for="r3">★★★☆☆ (3.0+)</label></div>
+      </div>
+      <div class="filter-card promo-filter-card">
+        <div style="font-size:24px;margin-bottom:8px">🎁</div>
+        <h4>Promo Hari Ini</h4>
+        <p>Belanja minimal Rp 500rb dapat poin 2x lipat!</p>
+      </div>
+    </aside>
+    <div>
+      <div class="sort-bar">
+        <p>Menampilkan <strong>138 produk</strong></p>
+        <select class="sort-select">
+          <option>Terpopuler</option>
+          <option>Terbaru</option>
+          <option>Harga: Rendah ke Tinggi</option>
+          <option>Harga: Tinggi ke Rendah</option>
+          <option>Rating Tertinggi</option>
+        </select>
+      </div>
+      <div class="prod-grid-3">
+        <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-1">🌬️<span class="prod-badge-sale">-18%</span><button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-1">Air Purifier</div><div class="prod-name">Beztro Pro X1 HEPA</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.9 (214)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 850.000</div><div class="prod-price">Rp 699.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+        <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-2">☕<span class="prod-badge-new">Baru</span><button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-2">Coffee Maker</div><div class="prod-name">Espresso Pro 3000 Auto</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.8 (98)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 1.200.000</div><div class="prod-price">Rp 999.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox" checked> Bandingkan</label></div></div>
+        <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-3">🫧<button class="wish-btn active" onclick="toggleWish(event,this)">♥</button></div><div class="prod-body"><div class="prod-category cat-tag-3">Vacuum Cleaner</div><div class="prod-name">SmartVac Cyclone 2200W</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.6 (156)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 780.000</div><div class="prod-price">Rp 649.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox" checked> Bandingkan</label></div></div>
+        <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-4">🍳<span class="prod-badge-sale">-25%</span><button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-4">Peralatan Masak</div><div class="prod-name">Air Fryer Digital 5L Touch</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.9 (312)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 620.000</div><div class="prod-price">Rp 465.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+        <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-5">❄️<button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-5">Pendingin Ruangan</div><div class="prod-name">Arctic Fan Pro 16" Tower</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.5 (87)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 450.000</div><div class="prod-price">Rp 385.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+        <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-6">👔<span class="prod-badge-new">Baru</span><button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-6">Setrika & Laundry</div><div class="prod-name">SteamPro Garment Steamer</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.7 (63)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 350.000</div><div class="prod-price">Rp 299.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+      </div>
+      <div class="pagination">
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">...</button>
+        <button class="page-btn">12</button>
+        <button class="page-btn">›</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: PRODUCT DETAIL -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-detail" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><a onclick="navigate('products')">Produk</a><span>›</span><span>Air Purifier</span><span>›</span><span>Beztro Pro X1</span></div></div>
+  <div class="detail-layout">
+    <div class="detail-imgs">
+      <div class="main-img main-img-bg">🌬️<button class="wish-btn-big" onclick="toggleWish(event,this)">♡</button></div>
+      <div class="thumb-row">
+        <div class="thumb active">🌬️</div>
+        <div class="thumb">📦</div>
+        <div class="thumb">🔧</div>
+        <div class="thumb">📋</div>
+      </div>
+    </div>
+    <div class="detail-info">
+      <div class="detail-category cat-tag-1">Air Purifier</div>
+      <h1 class="detail-title">Beztro Pro X1 Air Purifier HEPA Filter</h1>
+      <div class="detail-rating">
+        <span class="stars">★★★★★</span>
+        <strong>4.9</strong>
+        <span>214 Ulasan</span>
+        <span>·</span>
+        <span style="color:#00C875;font-weight:600">✓ Tersedia</span>
+      </div>
+      <div class="points-banner">🏆 Beli produk ini & dapatkan <strong>+70 poin loyalty</strong></div>
+      <div class="detail-price-box">
+        <div class="detail-price-old">Rp 850.000</div>
+        <div style="display:flex;align-items:center">
+          <span class="detail-price">Rp 699.000</span>
+          <span class="detail-badge-save">Hemat Rp 151.000</span>
+        </div>
+      </div>
+      <p class="detail-desc">Rasakan udara bersih dan segar setiap saat dengan teknologi HEPA Filter generasi terbaru. Mampu menyaring 99.97% partikel debu, serbuk sari, bulu hewan, dan polutan udara hingga 0.3 mikron. Ideal untuk kamar tidur, ruang keluarga, dan area kantor.</p>
+      <div class="detail-variants">
+        <h4>Ukuran Ruangan</h4>
+        <div class="variant-opts">
+          <button class="variant-btn active">≤ 20 m²</button>
+          <button class="variant-btn">20–40 m²</button>
+          <button class="variant-btn">40–60 m²</button>
+        </div>
+      </div>
+      <div class="detail-variants">
+        <h4>Warna</h4>
+        <div class="variant-opts">
+          <button class="variant-btn active">Putih</button>
+          <button class="variant-btn">Hitam</button>
+          <button class="variant-btn">Abu-abu</button>
+        </div>
+      </div>
+      <div class="qty-row">
+        <label>Jumlah:</label>
+        <div class="qty-ctrl"><button>−</button><span>1</span><button>+</button></div>
+        <span style="font-size:13px;color:var(--text-muted)">Stok: 48 unit</span>
+      </div>
+      <div class="detail-actions">
+        <a class="btn-primary" onclick="navigate('cart')">Tambah ke Keranjang</a>
+        <a class="btn-outline" onclick="navigate('checkout')">Beli Sekarang</a>
+        <button class="btn-icon-square" onclick="navigate('compare')" title="Bandingkan">⚖️</button>
+      </div>
+      <div class="detail-specs">
+        <h4>Spesifikasi Produk</h4>
+        <div class="spec-row"><span>Model</span><span>BZ-AP-X1-2024</span></div>
+        <div class="spec-row"><span>Luas Area</span><span>Hingga 20 m²</span></div>
+        <div class="spec-row"><span>Filter</span><span>True HEPA H13</span></div>
+        <div class="spec-row"><span>CADR</span><span>200 m³/jam</span></div>
+        <div class="spec-row"><span>Tingkat Kebisingan</span><span>22–52 dB</span></div>
+        <div class="spec-row"><span>Daya</span><span>35 Watt</span></div>
+        <div class="spec-row"><span>Garansi</span><span>2 Tahun Resmi</span></div>
+        <div class="spec-row"><span>Berat</span><span>3.2 kg</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="section" style="border-top:1px solid var(--border)">
+    <div class="section-header"><div class="section-eyebrow">Produk Serupa</div><h2 class="section-title">Kamu Mungkin Juga Suka</h2></div>
+    <div class="prod-grid">
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-1">🌬️<button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-1">Air Purifier</div><div class="prod-name">Beztro Mini X0 Portable</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.5 (78)</div><div class="prod-footer"><div><div class="prod-price">Rp 299.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-2">💧<button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-1">Air Purifier</div><div class="prod-name">Humidifier Ultrasonic Pro</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.8 (132)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 380.000</div><div class="prod-price">Rp 325.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-3">🌿<button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-1">Air Purifier</div><div class="prod-name">Ionizer Air Fresh 360°</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.4 (45)</div><div class="prod-footer"><div><div class="prod-price">Rp 450.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-4">🌬️<span class="prod-badge-new">Baru</span><button class="wish-btn" onclick="toggleWish(event,this)">♡</button></div><div class="prod-body"><div class="prod-category cat-tag-1">Air Purifier</div><div class="prod-name">Beztro Pro X2 Smart WiFi</div><div class="prod-rating"><span class="stars">★★★★★</span> 5.0 (12)</div><div class="prod-footer"><div><div class="prod-price">Rp 1.199.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div><label class="compare-check" onclick="event.stopPropagation()"><input type="checkbox"> Bandingkan</label></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: WISHLIST -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-wishlist" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Wishlist Saya</span></div></div>
+  <div class="page-hero"><div class="page-hero-inner"><h1>♥ Wishlist Saya</h1><p>Produk favorit yang kamu simpan untuk dibeli nanti</p></div></div>
+  <div class="section">
+    <div class="prod-grid">
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-3">🫧<button class="wish-btn active" onclick="toggleWish(event,this)">♥</button></div><div class="prod-body"><div class="prod-category cat-tag-3">Vacuum Cleaner</div><div class="prod-name">SmartVac Cyclone 2200W</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.6 (156)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 780.000</div><div class="prod-price">Rp 649.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-1">❄️<button class="wish-btn active" onclick="toggleWish(event,this)">♥</button></div><div class="prod-body"><div class="prod-category cat-tag-5">Pendingin Ruangan</div><div class="prod-name">Arctic Fan Pro 16" Tower</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.5 (87)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 450.000</div><div class="prod-price">Rp 385.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-2">💡<button class="wish-btn active" onclick="toggleWish(event,this)">♥</button></div><div class="prod-body"><div class="prod-category cat-tag-7">Smart Home</div><div class="prod-name">Smart Plug WiFi 4-Pack</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.7 (211)</div><div class="prod-footer"><div><div class="prod-price">Rp 249.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-4">🪒<button class="wish-btn active" onclick="toggleWish(event,this)">♥</button></div><div class="prod-body"><div class="prod-category cat-tag-8">Perawatan Diri</div><div class="prod-name">Hair Dryer Ionic Pro 2000W</div><div class="prod-rating"><span class="stars">★★★★★</span> 4.8 (189)</div><div class="prod-footer"><div><div class="prod-price-old">Rp 320.000</div><div class="prod-price">Rp 269.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div></div></div>
+      <div class="prod-card" onclick="navigate('detail')"><div class="prod-img prod-img-5">☕<button class="wish-btn active" onclick="toggleWish(event,this)">♥</button></div><div class="prod-body"><div class="prod-category cat-tag-2">Coffee Maker</div><div class="prod-name">Drip Coffee Maker Glass 1.2L</div><div class="prod-rating"><span class="stars">★★★★☆</span> 4.5 (76)</div><div class="prod-footer"><div><div class="prod-price">Rp 389.000</div></div><button class="btn-cart" onclick="event.stopPropagation()">🛒</button></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: COMPARE -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-compare" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Bandingkan Produk</span></div></div>
+  <div class="page-hero"><div class="page-hero-inner"><h1>⚖️ Bandingkan Produk</h1><p>Lihat perbandingan spesifikasi untuk menentukan pilihan terbaik</p></div></div>
+  <div class="section">
+    <div class="compare-table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th class="compare-label-col">Produk</th>
+            <th>
+              <div class="compare-prod"><div class="compare-img prod-img-2">☕</div><div class="compare-name">Espresso Pro 3000 Automatic</div><div class="compare-price">Rp 999.000</div></div>
+            </th>
+            <th>
+              <div class="compare-prod"><div class="compare-img prod-img-3">🫧</div><div class="compare-name">SmartVac Cyclone 2200W</div><div class="compare-price">Rp 649.000</div></div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Rating</td><td>★★★★★ 4.8 (98)</td><td>★★★★☆ 4.6 (156)</td></tr>
+          <tr><td>Kategori</td><td>Coffee Maker</td><td>Vacuum Cleaner</td></tr>
+          <tr><td>Daya</td><td>1450 Watt</td><td>2200 Watt</td></tr>
+          <tr><td>Garansi</td><td>1 Tahun Resmi</td><td>2 Tahun Resmi</td></tr>
+          <tr><td>Berat</td><td>4.5 kg</td><td>2.8 kg</td></tr>
+          <tr><td>Warna Tersedia</td><td>Silver, Hitam</td><td>Putih, Biru, Hitam</td></tr>
+          <tr><td>Fitur Khusus</td><td>Penggiling Biji Otomatis, Milk Frother</td><td>Cordless, HEPA Filter, Self-Standing</td></tr>
+          <tr><td></td><td><button class="btn-primary btn-sm" onclick="navigate('detail')">Beli Sekarang</button></td><td><button class="btn-primary btn-sm" onclick="navigate('detail')">Beli Sekarang</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: CART -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-cart" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Keranjang Belanja</span></div></div>
+  <div class="cart-layout">
+    <div>
+      <div class="cart-header">
+        <h2>Keranjang Belanja <span style="color:var(--text-muted);font-size:18px">(3 item)</span></h2>
+        <a onclick="navigate('products')">← Lanjut Belanja</a>
+      </div>
+      <div class="cart-item">
+        <div class="cart-item-img prod-img-1">🌬️</div>
+        <div class="cart-item-info">
+          <div class="cart-item-cat cat-tag-1">Air Purifier</div>
+          <div class="cart-item-name">Beztro Pro X1 Air Purifier HEPA Filter</div>
+          <div class="cart-item-variant">Ukuran: ≤ 20 m² · Warna: Putih</div>
+          <div class="cart-item-actions"><div class="qty-ctrl"><button>−</button><span>1</span><button>+</button></div><button class="cart-item-remove">🗑</button></div>
+        </div>
+        <div class="cart-item-price"><span>Rp 850.000</span><strong>Rp 699.000</strong></div>
+      </div>
+      <div class="cart-item">
+        <div class="cart-item-img prod-img-4">🍳</div>
+        <div class="cart-item-info">
+          <div class="cart-item-cat cat-tag-4">Peralatan Masak</div>
+          <div class="cart-item-name">Air Fryer Digital 5L Touchscreen</div>
+          <div class="cart-item-variant">Warna: Hitam</div>
+          <div class="cart-item-actions"><div class="qty-ctrl"><button>−</button><span>2</span><button>+</button></div><button class="cart-item-remove">🗑</button></div>
+        </div>
+        <div class="cart-item-price"><span>Rp 1.240.000</span><strong>Rp 930.000</strong></div>
+      </div>
+      <div class="cart-item">
+        <div class="cart-item-img prod-img-2">☕</div>
+        <div class="cart-item-info">
+          <div class="cart-item-cat cat-tag-2">Coffee Maker</div>
+          <div class="cart-item-name">Espresso Pro 3000 Automatic</div>
+          <div class="cart-item-variant">Warna: Silver</div>
+          <div class="cart-item-actions"><div class="qty-ctrl"><button>−</button><span>1</span><button>+</button></div><button class="cart-item-remove">🗑</button></div>
+        </div>
+        <div class="cart-item-price"><span>Rp 1.200.000</span><strong>Rp 999.000</strong></div>
+      </div>
+    </div>
+    <div>
+      <div class="points-banner" style="margin-bottom:16px">🏆 Pesanan ini akan memberi kamu <strong>+263 poin</strong></div>
+      <div class="cart-summary">
+        <h3>Ringkasan Pesanan</h3>
+        <div class="summary-row"><span>Subtotal (4 item)</span><span>Rp 2.628.000</span></div>
+        <div class="summary-row"><span>Diskon Promo</span><span style="color:#00C875">− Rp 462.000</span></div>
+        <div class="summary-row"><span>Ongkos Kirim</span><span style="color:#00C875">GRATIS</span></div>
+        <div class="summary-row total"><span>Total</span><span>Rp 2.628.000</span></div>
+        <div class="coupon-box"><input type="text" placeholder="Kode kupon..."><button>Pakai</button></div>
+        <a class="btn-primary" onclick="navigate('checkout')" style="display:block;text-align:center;padding:14px;font-size:15px;margin-top:8px">Lanjut ke Checkout →</a>
+        <div style="display:flex;justify-content:center;gap:16px;margin-top:16px"><span style="font-size:24px">💳</span><span style="font-size:24px">🏦</span><span style="font-size:24px">📱</span></div>
+        <p style="text-align:center;font-size:12px;color:var(--text-muted);margin-top:6px">Transfer Bank · QRIS · e-Wallet · COD</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: CHECKOUT -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-checkout" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><a onclick="navigate('cart')">Keranjang</a><span>›</span><span>Checkout</span></div></div>
+  <div style="max-width:1200px;margin:0 auto;padding:32px 24px 0">
+    <div class="checkout-steps">
+      <div class="step-item"><div class="step-num done">✓</div><span class="step-label" style="color:var(--text-secondary)">Keranjang</span></div>
+      <div class="step-line"></div>
+      <div class="step-item"><div class="step-num active">2</div><span class="step-label active">Pengiriman</span></div>
+      <div class="step-line"></div>
+      <div class="step-item"><div class="step-num inactive">3</div><span class="step-label inactive">Pembayaran</span></div>
+      <div class="step-line"></div>
+      <div class="step-item"><div class="step-num inactive">4</div><span class="step-label inactive">Konfirmasi</span></div>
+    </div>
+  </div>
+  <div class="checkout-layout">
+    <div>
+      <div class="form-section">
+        <h3>📍 Informasi Pengiriman</h3>
+        <div class="form-row"><div class="form-group"><label>Nama Depan</label><input type="text" placeholder="Nama depan"></div><div class="form-group"><label>Nama Belakang</label><input type="text" placeholder="Nama belakang"></div></div>
+        <div class="form-row"><div class="form-group"><label>Email</label><input type="email" placeholder="email@contoh.com"></div><div class="form-group"><label>No. Telepon</label><input type="tel" placeholder="08xx xxxx xxxx"></div></div>
+        <div style="margin-bottom:14px"><div class="form-group"><label>Alamat Lengkap</label><input type="text" placeholder="Jalan, No. Rumah, RT/RW"></div></div>
+        <div class="form-row"><div class="form-group"><label>Kota</label><select><option>Pilih Kota</option><option>Jakarta</option><option>Surabaya</option><option>Bandung</option><option>Medan</option></select></div><div class="form-group"><label>Provinsi</label><select><option>Pilih Provinsi</option><option>DKI Jakarta</option><option>Jawa Timur</option><option>Jawa Barat</option></select></div></div>
+        <div class="form-row"><div class="form-group"><label>Kode Pos</label><input type="text" placeholder="12345"></div><div class="form-group"><label>Catatan</label><input type="text" placeholder="Catatan untuk kurir (opsional)"></div></div>
+      </div>
+      <div class="form-section">
+        <h3>🚚 Pilih Metode Pengiriman</h3>
+        <div class="shipping-opts">
+          <div class="ship-opt active"><input type="radio" name="ship" checked><div class="ship-opt-info"><strong>JNE REG</strong><span>Estimasi 2-3 hari kerja</span></div><span class="ship-opt-price">Gratis</span></div>
+          <div class="ship-opt"><input type="radio" name="ship"><div class="ship-opt-info"><strong>JNE YES (Yakin Esok Sampai)</strong><span>Estimasi 1 hari kerja</span></div><span class="ship-opt-price">Rp 25.000</span></div>
+          <div class="ship-opt"><input type="radio" name="ship"><div class="ship-opt-info"><strong>SiCepat BEST</strong><span>Estimasi 1-2 hari kerja</span></div><span class="ship-opt-price">Rp 15.000</span></div>
+          <div class="ship-opt"><input type="radio" name="ship"><div class="ship-opt-info"><strong>GoSend Same Day</strong><span>Pengiriman hari ini (Jakarta & sekitarnya)</span></div><span class="ship-opt-price">Rp 45.000</span></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h3>💳 Metode Pembayaran</h3>
+        <div class="shipping-opts">
+          <div class="ship-opt active"><input type="radio" name="pay" checked><div class="ship-opt-info"><strong>Transfer Bank</strong><span>BCA, BNI, BRI, Mandiri</span></div><span style="font-size:20px">🏦</span></div>
+          <div class="ship-opt"><input type="radio" name="pay"><div class="ship-opt-info"><strong>QRIS</strong><span>Semua dompet digital</span></div><span style="font-size:20px">📱</span></div>
+          <div class="ship-opt"><input type="radio" name="pay"><div class="ship-opt-info"><strong>COD (Bayar di Tempat)</strong><span>Tersedia untuk area tertentu</span></div><span style="font-size:20px">💵</span></div>
+          <div class="ship-opt"><input type="radio" name="pay"><div class="ship-opt-info"><strong>Kartu Kredit</strong><span>Visa, Mastercard, JCB</span></div><span style="font-size:20px">💳</span></div>
+        </div>
+      </div>
+      <a class="btn-primary" onclick="navigate('home')" style="display:block;text-align:center;padding:15px;font-size:16px;margin-bottom:40px">Konfirmasi & Buat Pesanan →</a>
+    </div>
+    <div>
+      <div class="checkout-order">
+        <h3>Ringkasan Pesanan</h3>
+        <div class="co-item"><div class="co-item-img prod-img-1">🌬️</div><div><div class="co-item-name">Beztro Pro X1 Air Purifier</div><div class="co-item-var">Putih · ≤ 20 m² · ×1</div><div class="co-item-price">Rp 699.000</div></div></div>
+        <div class="co-item"><div class="co-item-img prod-img-4">🍳</div><div><div class="co-item-name">Air Fryer Digital 5L Touch</div><div class="co-item-var">Hitam · ×2</div><div class="co-item-price">Rp 930.000</div></div></div>
+        <div class="co-item"><div class="co-item-img prod-img-2">☕</div><div><div class="co-item-name">Espresso Pro 3000 Auto</div><div class="co-item-var">Silver · ×1</div><div class="co-item-price">Rp 999.000</div></div></div>
+        <div style="margin-top:16px">
+          <div class="summary-row"><span>Subtotal</span><span>Rp 2.628.000</span></div>
+          <div class="summary-row"><span>Ongkos Kirim</span><span style="color:#00C875">Gratis</span></div>
+          <div class="summary-row"><span>Diskon</span><span style="color:#00C875">− Rp 462.000</span></div>
+          <div class="summary-row total"><span>Total</span><span>Rp 2.628.000</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: BLOG -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-blog" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Blog</span></div></div>
+  <div class="page-hero"><div class="page-hero-inner"><h1>Blog Beztro</h1><p>Tips, panduan, dan inspirasi untuk kehidupan rumah yang lebih nyaman</p></div></div>
+  <div class="section">
+    <div class="blog-grid">
+      <div class="blog-card"><div class="blog-img blog-img-1">🌬️</div><div class="blog-body"><div class="blog-tags"><span class="blog-tag tag-1">Air Purifier</span><span class="blog-tag tag-2">Tips</span></div><div class="blog-title">5 Tanda Saatnya Ganti Filter Air Purifier Anda</div><div class="blog-excerpt">Filter air purifier yang tidak diganti tepat waktu bisa menurunkan kualitas udara. Kenali tanda-tandanya sebelum terlambat...</div><div class="blog-meta"><span>15 Mei 2025</span><span>5 min baca</span></div></div></div>
+      <div class="blog-card"><div class="blog-img blog-img-2">🍳</div><div class="blog-body"><div class="blog-tags"><span class="blog-tag tag-3">Air Fryer</span><span class="blog-tag tag-4">Resep</span></div><div class="blog-title">10 Resep Sehat Menggunakan Air Fryer untuk Keluarga</div><div class="blog-excerpt">Air fryer bukan hanya untuk gorengan. Temukan 10 resep sehat yang bisa dibuat dalam hitungan menit dengan hasil sempurna...</div><div class="blog-meta"><span>10 Mei 2025</span><span>8 min baca</span></div></div></div>
+      <div class="blog-card"><div class="blog-img blog-img-3">☕</div><div class="blog-body"><div class="blog-tags"><span class="blog-tag tag-1">Coffee Maker</span><span class="blog-tag tag-2">Panduan</span></div><div class="blog-title">Panduan Lengkap Merawat Mesin Espresso di Rumah</div><div class="blog-excerpt">Mesin espresso yang terawat akan bertahan bertahun-tahun. Pelajari cara membersihkan dan merawatnya dengan benar...</div><div class="blog-meta"><span>5 Mei 2025</span><span>6 min baca</span></div></div></div>
+      <div class="blog-card"><div class="blog-img blog-img-4">💡</div><div class="blog-body"><div class="blog-tags"><span class="blog-tag tag-3">Smart Home</span><span class="blog-tag tag-4">Review</span></div><div class="blog-title">Review: Mengubah Rumah Biasa Menjadi Smart Home dengan Budget Terjangkau</div><div class="blog-excerpt">Smart home tidak harus mahal. Kami mencoba berbagai perangkat terjangkau dan merangkum yang terbaik untuk Anda...</div><div class="blog-meta"><span>1 Mei 2025</span><span>10 min baca</span></div></div></div>
+      <div class="blog-card"><div class="blog-img blog-img-5">🫧</div><div class="blog-body"><div class="blog-tags"><span class="blog-tag tag-1">Vacuum</span></div><div class="blog-title">Robot Vacuum vs Vacuum Biasa: Mana yang Lebih Tepat?</div><div class="blog-excerpt">Perbandingan mendalam antara robot vacuum cleaner dan vacuum konvensional. Temukan yang paling cocok untuk hunian Anda...</div><div class="blog-meta"><span>25 Apr 2025</span><span>7 min baca</span></div></div></div>
+      <div class="blog-card"><div class="blog-img blog-img-6">🏠</div><div class="blog-body"><div class="blog-tags"><span class="blog-tag tag-2">B2B</span><span class="blog-tag tag-4">Bisnis</span></div><div class="blog-title">Cara Memulai Bisnis Reseller Home Appliance yang Menguntungkan</div><div class="blog-excerpt">Bisnis reseller home appliance punya margin yang menarik. Pelajari strategi memulai dari nol hingga mendapatkan omzet...</div><div class="blog-meta"><span>20 Apr 2025</span><span>9 min baca</span></div></div></div>
+    </div>
+    <div class="pagination">
+      <button class="page-btn active">1</button><button class="page-btn">2</button><button class="page-btn">3</button><button class="page-btn">›</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: ABOUT -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="about-hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-badge" style="margin:0 auto 16px;display:inline-flex">✨ Tentang Beztro Electronics</div>
+    <h1>Distributor Terpercaya<br>sejak <span class="text-gradient">2018</span></h1>
+    <p>Membangun kepercayaan satu produk pada satu waktu, untuk kehidupan rumah tangga Indonesia yang lebih baik.</p>
+    <div class="about-stats">
+      <div class="about-stat"><strong>10.000+</strong><span>Produk Terjual</span></div>
+      <div class="about-stat"><strong>500+</strong><span>Mitra Reseller</span></div>
+      <div class="about-stat"><strong>34</strong><span>Provinsi Terjangkau</span></div>
+      <div class="about-stat"><strong>7 Tahun</strong><span>Berpengalaman</span></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="about-story">
+      <div>
+        <div class="section-eyebrow">Cerita Kami</div>
+        <h2 class="section-title" style="text-align:left">Dari Passion Menjadi Kepercayaan</h2>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:16px">Beztro Electronics lahir dari keyakinan bahwa setiap rumah tangga Indonesia berhak mendapatkan peralatan berkualitas tinggi dengan harga yang terjangkau. Kami memulai perjalanan ini di tahun 2018 sebagai distributor kecil yang fokus pada kualitas dan kepercayaan.</p>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px">Kini, kami telah berkembang menjadi salah satu distributor small home appliances terkemuka di Indonesia, melayani pelanggan individu maupun mitra bisnis di seluruh nusantara melalui berbagai kanal penjualan.</p>
+        <div style="display:flex;gap:12px"><a class="btn-primary" onclick="navigate('products')">Lihat Produk Kami</a><a class="btn-outline" onclick="navigate('b2b')">Jadi Mitra Kami</a></div>
+      </div>
+      <div class="about-trophy">🏆</div>
+    </div>
+    <div class="section-header">
+      <div class="section-eyebrow">Tim Kami</div>
+      <h2 class="section-title">Orang-orang di Balik Beztro</h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card"><div class="team-avatar team-av-1">AR</div><div class="team-name">Ahmad Rizki</div><div class="team-role">CEO & Co-Founder</div></div>
+      <div class="team-card"><div class="team-avatar team-av-2">SP</div><div class="team-name">Siti Pertiwi</div><div class="team-role">COO & Co-Founder</div></div>
+      <div class="team-card"><div class="team-avatar team-av-3">BH</div><div class="team-name">Budi Hartono</div><div class="team-role">Head of Operations</div></div>
+      <div class="team-card"><div class="team-avatar team-av-4">DF</div><div class="team-name">Dewi Fitriani</div><div class="team-role">Digital Marketing Lead</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: B2B -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-b2b" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Program B2B / Reseller</span></div></div>
+  <div class="page-hero"><div class="page-hero-inner"><h1>Program B2B & Reseller</h1><p>Bergabunglah dengan 500+ mitra dan bangun bisnis yang menguntungkan bersama Beztro</p></div></div>
+  <div class="section">
+    <div class="b2b-cards-grid">
+      <div class="b2b-card-box box-1">
+        <div style="font-size:48px;margin-bottom:16px">💰</div>
+        <h3>Harga Grosir</h3>
+        <p>Dapatkan harga khusus distributor dengan margin hingga 30% di atas harga retail</p>
+      </div>
+      <div class="b2b-card-box box-2 featured">
+        <span class="featured-badge">Populer</span>
+        <div style="font-size:48px;margin-bottom:16px">🎯</div>
+        <h3>Dukungan Penuh</h3>
+        <p>Dedicated account manager, materi marketing siap pakai, dan pelatihan produk gratis</p>
+      </div>
+      <div class="b2b-card-box box-3">
+        <div style="font-size:48px;margin-bottom:16px">📊</div>
+        <h3>Analitik Bisnis</h3>
+        <p>Dashboard khusus reseller untuk memantau penjualan, komisi, dan performa bisnis Anda</p>
+      </div>
+    </div>
+    <div class="b2b-form-card">
+      <div class="section-header" style="margin-bottom:32px"><h2 class="section-title" style="font-size:28px">Daftar Menjadi Mitra</h2><p class="section-sub">Isi formulir berikut dan tim kami akan menghubungi Anda dalam 1x24 jam</p></div>
+      <div class="form-row"><div class="form-group"><label>Nama Lengkap</label><input type="text" placeholder="Nama lengkap Anda"></div><div class="form-group"><label>Nama Bisnis</label><input type="text" placeholder="Nama toko / perusahaan"></div></div>
+      <div class="form-row" style="margin-top:14px"><div class="form-group"><label>Email Bisnis</label><input type="email" placeholder="email@bisnis.com"></div><div class="form-group"><label>No. WhatsApp</label><input type="tel" placeholder="08xx xxxx xxxx"></div></div>
+      <div class="form-group" style="margin-top:14px"><label>Jenis Bisnis</label><select><option>Pilih Jenis Bisnis</option><option>Toko Online (Marketplace)</option><option>Toko Fisik</option><option>Keduanya</option><option>Dropshipper</option></select></div>
+      <div class="form-group" style="margin-top:14px"><label>Kota / Wilayah</label><input type="text" placeholder="Kota Anda"></div>
+      <a class="btn-primary" style="display:block;text-align:center;padding:14px;font-size:15px;margin-top:24px">Kirim Pendaftaran →</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: ACCOUNT -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-account" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Akun Saya</span></div></div>
+  <div class="account-layout">
+    <div class="account-sidebar">
+      <div class="account-profile">
+        <div class="account-avatar">SR</div>
+        <div class="account-name">Sari Rahayu</div>
+        <div class="account-email">sari@email.com</div>
+        <div class="account-tier-badge">🥇 Gold Member</div>
+      </div>
+      <div class="points-card">
+        <div class="points-card-row"><span>Poin kamu</span><strong>2.450</strong></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:49%"></div></div>
+        <div class="points-card-note">2.550 poin lagi untuk naik ke Platinum 💎</div>
+      </div>
+      <div class="account-menu">
+        <div class="account-menu-item active"><span class="menu-icon">📦</span> Pesanan Saya</div>
+        <div class="account-menu-item" onclick="navigate('wishlist')"><span class="menu-icon">❤️</span> Wishlist</div>
+        <div class="account-menu-item"><span class="menu-icon">🏆</span> Poin & Rewards</div>
+        <div class="account-menu-item"><span class="menu-icon">📍</span> Alamat</div>
+        <div class="account-menu-item"><span class="menu-icon">👤</span> Profil</div>
+        <div class="account-menu-item"><span class="menu-icon">🔔</span> Notifikasi</div>
+        <div class="account-menu-item" style="color:#FF6B4A"><span class="menu-icon">🚪</span> Keluar</div>
+      </div>
+    </div>
+    <div class="account-content">
+      <h2 style="font-size:22px;font-weight:800;margin-bottom:20px">Pesanan Saya</h2>
+      <div class="order-card">
+        <div class="order-header"><div><div class="order-id">BZ-2025-0512</div><div class="order-date">12 Mei 2025</div></div><span class="order-status status-delivered">✓ Terkirim</span></div>
+        <div class="order-items"><div class="order-item-img prod-img-1">🌬️</div><div class="order-item-img prod-img-4">🍳</div></div>
+        <div class="order-total"><span>2 produk · +163 poin</span><strong>Rp 1.164.000</strong></div>
+      </div>
+      <div class="order-card">
+        <div class="order-header"><div><div class="order-id">BZ-2025-0498</div><div class="order-date">5 Mei 2025</div></div><span class="order-status status-delivered">✓ Terkirim</span></div>
+        <div class="order-items"><div class="order-item-img prod-img-2">☕</div></div>
+        <div class="order-total"><span>1 produk · +100 poin</span><strong>Rp 999.000</strong></div>
+      </div>
+      <div class="order-card">
+        <div class="order-header"><div><div class="order-id">BZ-2025-0531</div><div class="order-date">18 Mei 2025</div></div><span class="order-status status-shipped">🚚 Dalam Pengiriman</span></div>
+        <div class="order-items"><div class="order-item-img prod-img-3">🫧</div></div>
+        <div class="order-total"><span>1 produk · +65 poin</span><strong>Rp 649.000</strong></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: TRACK -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-track" class="page">
+  <div class="breadcrumb"><div class="breadcrumb-inner"><a onclick="navigate('home')">Beranda</a><span>›</span><span>Lacak Pesanan</span></div></div>
+  <div class="page-hero"><div class="page-hero-inner"><h1>Lacak Pesanan</h1><p>Masukkan nomor pesanan untuk melihat status pengiriman Anda</p></div></div>
+  <div class="section" style="max-width:640px;margin:0 auto">
+    <div class="track-search-card">
+      <div class="form-group" style="margin-bottom:16px"><label>Nomor Pesanan</label><input type="text" placeholder="Contoh: BZ-2025-0512" value="BZ-2025-0531"></div>
+      <button class="btn-primary" style="width:100%;padding:13px;font-size:15px">Lacak Sekarang</button>
+    </div>
+    <div class="track-result-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+        <div><div style="font-size:14px;font-weight:700">BZ-2025-0531</div><div style="font-size:12px;color:var(--text-muted)">SmartVac Cyclone 2200W · JNE REG</div></div>
+        <span class="order-status status-shipped">🚚 Dalam Pengiriman</span>
+      </div>
+      <div class="track-timeline">
+        <div class="track-step done">
+          <div class="track-dot"></div>
+          <div><div style="font-size:13px;font-weight:600">Dalam Pengiriman</div><div style="font-size:12px;color:var(--text-muted)">18 Mei 2025 · 10:32</div><div style="font-size:12px;color:var(--text-secondary)">Paket sedang dalam pengiriman menuju tujuan</div></div>
+        </div>
+        <div class="track-step">
+          <div class="track-dot"></div>
+          <div><div style="font-size:13px;font-weight:600;color:var(--text-muted)">Diterima di Hub Jakarta</div><div style="font-size:12px;color:var(--text-muted)">17 Mei 2025 · 22:15</div></div>
+        </div>
+        <div class="track-step">
+          <div class="track-dot"></div>
+          <div><div style="font-size:13px;font-weight:600;color:var(--text-muted)">Diserahkan ke Kurir</div><div style="font-size:12px;color:var(--text-muted)">17 Mei 2025 · 14:00</div></div>
+        </div>
+        <div class="track-step last">
+          <div class="track-dot"></div>
+          <div><div style="font-size:13px;font-weight:600;color:var(--text-muted)">Pesanan Dikonfirmasi</div><div style="font-size:12px;color:var(--text-muted)">17 Mei 2025 · 09:30</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:16px"><div class="logo-box">BZ</div><div class="logo-text"><strong>beztro</strong><span>Electronics</span></div></div>
+        <p>Distributor resmi small home appliances terpercaya di Indonesia. Melayani B2C dan B2B dengan standar kualitas terbaik sejak 2018.</p>
+        <div class="footer-social">
+          <a class="social-btn" title="Instagram">📸</a>
+          <a class="social-btn" title="TikTok">🎵</a>
+          <a class="social-btn" title="Facebook">📘</a>
+          <a class="social-btn" title="YouTube">▶️</a>
+          <a class="social-btn" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Produk</h4>
+        <ul>
+          <li><a onclick="navigate('products')">Air Purifier</a></li>
+          <li><a onclick="navigate('products')">Coffee Maker</a></li>
+          <li><a onclick="navigate('products')">Peralatan Masak</a></li>
+          <li><a onclick="navigate('products')">Vacuum Cleaner</a></li>
+          <li><a onclick="navigate('products')">Smart Home</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan</h4>
+        <ul>
+          <li><a onclick="navigate('track')">Lacak Pesanan</a></li>
+          <li><a onclick="navigate('b2b')">Program B2B</a></li>
+          <li><a>Garansi & Retur</a></li>
+          <li><a>Pusat Bantuan</a></li>
+          <li><a>Hubungi Kami</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Perusahaan</h4>
+        <ul>
+          <li><a onclick="navigate('about')">Tentang Kami</a></li>
+          <li><a onclick="navigate('blog')">Blog</a></li>
+          <li><a>Karir</a></li>
+          <li><a>Kebijakan Privasi</a></li>
+          <li><a>Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Beztro Electronics. All rights reserved.</p>
+      <div class="payment-icons">
+        <span class="pay-icon">BCA</span><span class="pay-icon">BNI</span><span class="pay-icon">BRI</span><span class="pay-icon">QRIS</span><span class="pay-icon">JNE</span><span class="pay-icon">SiCepat</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- LIVE CHAT WIDGET -->
+<div class="chat-widget">
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-header-info"><div class="chat-avatar">🎧</div><div><strong>Beztro Support</strong><span>Online · Biasanya balas dalam 1 menit</span></div></div>
+      <button class="chat-close" onclick="toggleChat()">×</button>
+    </div>
+    <div class="chat-body">
+      <div class="chat-msg bot">Halo! 👋 Selamat datang di Beztro Electronics. Ada yang bisa kami bantu?</div>
+      <div class="chat-msg bot">Kamu bisa tanya soal produk, pesanan, atau program reseller ya!</div>
+      <div class="chat-quick-replies">
+        <button class="chat-quick">Status pesanan saya</button>
+        <button class="chat-quick">Tanya produk</button>
+        <button class="chat-quick">Info reseller</button>
+      </div>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" placeholder="Tulis pesan...">
+      <button class="chat-send">➤</button>
+    </div>
+  </div>
+  <button class="chat-fab" onclick="toggleChat()">💬<span class="chat-fab-badge">1</span></button>
+</div>
+
+<!-- SPIN WHEEL MODAL -->
+<div class="spin-modal" id="spinModal">
+  <div class="spin-modal-content">
+    <button class="spin-modal-close" onclick="closeSpinWheel()">×</button>
+    <h2>🎰 Putar & Menangkan Hadiah!</h2>
+    <p>Putar roda keberuntungan dan dapatkan voucher diskon spesial</p>
+    <div class="big-wheel-wrap">
+      <div class="wheel big-wheel" id="bigWheel">
+        <div class="wheel-segment seg-1">5%</div>
+        <div class="wheel-segment seg-2">10%</div>
+        <div class="wheel-segment seg-3">15%</div>
+        <div class="wheel-segment seg-4">20%</div>
+        <div class="wheel-segment seg-5">25%</div>
+        <div class="wheel-segment seg-6">50%</div>
+        <div class="wheel-segment seg-7">7%</div>
+        <div class="wheel-segment seg-8">Coba Lagi</div>
+      </div>
+      <div class="wheel-pointer big-pointer">▼</div>
+    </div>
+    <button class="btn-primary" id="spinBtn" onclick="spinWheel()" style="margin-top:24px;padding:14px 40px;font-size:16px">Putar Sekarang</button>
+    <p class="spin-note">1x kesempatan per hari untuk member</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
